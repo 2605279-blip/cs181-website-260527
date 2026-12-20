@@ -1,0 +1,67 @@
+
+[
+  {
+    "id": 1,
+    "name": "Hunza Valley",
+    "category": "mountains",
+    "location": "Gilgit-Baltistan",
+    "description": "Discover beautiful mountains, green landscapes and breathtaking views.",
+    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
+  },
+  {
+    "id": 2,
+    "name": "K2",
+    "category": "mountains",
+    "location": "Karakoram, Gilgit-Baltistan",
+    "description": "Explore the magnificent mountain scenery of the Karakoram range.",
+    "image": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606"
+  },
+  {
+    "id": 3,
+    "name": "Skardu",
+    "category": "mountains",
+    "location": "Gilgit-Baltistan",
+    "description": "Experience beautiful mountain landscapes and peaceful surroundings.",
+    "image": "https://images.unsplash.com/photo-1464278533981-50106e6176b1"
+  },
+  {
+    "id": 4,
+    "name": "Neelum Valley",
+    "category": "valleys",
+    "location": "Azad Kashmir",
+    "description": "Enjoy green valleys, flowing rivers and beautiful forests.",
+    "image": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+  },
+  {
+    "id": 5,
+    "name": "Fairy Meadows",
+    "category": "valleys",
+    "location": "Gilgit-Baltistan",
+    "description": "Discover green meadows and spectacular mountain scenery.",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+  },
+  {
+    "id": 6,
+    "name": "Lake Saif-ul-Malook",
+    "category": "valleys",
+    "location": "Naran, Khyber Pakhtunkhwa",
+    "description": "Visit a beautiful mountain lake surrounded by stunning scenery.",
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+  },
+  {
+    "id": 7,
+    "name": "Badshahi Mosque",
+    "category": "historical",
+    "location": "Lahore, Punjab",
+    "description": "Explore the magnificent Mughal architecture of Lahore.",
+    "image": "https://images.unsplash.com/photo-1565552645632-d725f8bfc19a"
+  },
+  {
+    "id": 8,
+    "name": "Faisal Mosque",
+    "category": "historical",
+    "location": "Islamabad",
+    "description": "Visit one of Pakistan's most famous architectural landmarks.",
+    "image": "https://images.unsplash.com/photo-1565552645632-d725f8bfc19a"
+  }
+]

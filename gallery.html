@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Explore Pakistan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Explore<span>Pakistan</span></a>
+        <button class="menu-btn" id="menu-btn">☰</button>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Destinations</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="hero-subtitle">TRAVEL AND DISCOVER</p>
+        <h1>Explore Amazing Destinations</h1>
+        <p>Find your next adventure in the beautiful land of Pakistan.</p>
+    </div>
+</section>
+
+<section class="featured">
+
+    <h2>Explore Destinations</h2>
+    <p>Search and discover famous tourist destinations of Pakistan.</p>
+
+    <input
+        type="text"
+        id="searchInput"
+        class="search-box"
+        placeholder="Search destinations..."
+    >
+
+   
+<div class="filter-buttons">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="mountains">Mountains</button>
+    <button class="filter-btn" data-category="valleys">Valleys</button>
+    <button class="filter-btn" data-category="historical">Historical</button>
+</div>
+
+    <div class="destination-grid">
+
+        <div class="destination-card" data-category="valleys">
+            <img src="https://images.unsplash.com/photo-1590725140246-20acdee442be?w=600"
+                 alt="Hunza Valley">
+            <div class="card-content">
+                <h3>Hunza Valley</h3>
+                <p>Gilgit-Baltistan</p>
+                <p>Famous for its breathtaking mountains and beautiful scenery.</p>
+            </div>
+        </div>
+
+       <div class="destination-card" data-category="mountains">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600"
+                 alt="Mountain landscape">
+            <div class="card-content">
+                <h3>K2</h3>
+                <p>Gilgit-Baltistan</p>
+                <p>One of the world's most famous and challenging mountain peaks.</p>
+            </div>
+       </div>
+
+       <div class="destination-card" data-category="valleys">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+                 alt="Skardu landscape">
+            <div class="card-content">
+                <h3>Skardu</h3>
+                <p>Gilgit-Baltistan</p>
+                <p>Known for its lakes, mountains and beautiful landscapes.</p>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="valleys">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=600"
+                 alt="Green forest">
+            <div class="card-content">
+                <h3>Swat Valley</h3>
+                <p>Khyber Pakhtunkhwa</p>
+                <p>Popular for green forests, rivers and natural beauty.</p>
+            </div>
+        </div>
+
+        <div class="destination-card" data-category="historical">
+            <img src="https://images.unsplash.com/photo-1598434192043-71111c1b3f41?w=600"
+                 alt="Historical architecture">
+            <div class="card-content">
+                <h3>Badshahi Mosque</h3>
+                <p>Lahore, Punjab</p>
+                <p>A magnificent example of Mughal architecture.</p>
+            </div>
+        </div>
+
+       <div class="destination-card" data-category="historical">
+            <img src="https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=600"
+                 alt="Historical monument">
+            <div class="card-content">
+                <h3>Faisal Mosque</h3>
+                <p>Islamabad</p>
+                <p>A famous landmark known for its unique architecture.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© <span id="year"></span> Explore Pakistan</p>
+    <p>Umman Arshad | Roll No: 2605279</p>
+    <a href="index.html">Back to Home</a>
+</footer>
+
+</body>
+</html>
